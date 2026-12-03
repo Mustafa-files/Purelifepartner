@@ -675,11 +675,11 @@ export const ARTICLES: Article[] = [
     title: "Second Marriage: How to Find a Partner After Divorce or Losing a Spouse",
     metaTitle: "Second Marriage: Finding a Partner Again | PureLifePartner",
     description:
-      "A practical guide to second marriage and remarriage after divorce or losing a spouse: when you are ready, children, family, faith and how to use a second marriage website safely.",
+      "A practical guide to second marriage (2nd marriage) and remarriage after divorce or losing a spouse: when you are ready, children, family, faith and how to use a second marriage website safely.",
     category: "Finding a Partner",
     audience: "all",
     published: "2026-11-17",
-    updated: "2026-11-17",
+    updated: "2026-12-03",
     readMinutes: 9,
     summary:
       "A second marriage can be just as happy as a first, and often more so, because you know yourself and what you need. Give yourself time to heal, be open about your marital status and any children, involve the people who matter to you, and search where others are also looking for remarriage, such as a matrimonial site that lets you filter by marital status.",
@@ -718,6 +718,9 @@ export const ARTICLES: Article[] = [
           "Be clear about arrangements with your former spouse, such as contact and school, if they apply.",
           "If both of you have children, talk about how you will blend the two families fairly.",
         ],
+        after: [
+          "Our guide to a second marriage with children covers introductions, stepparenting and blended families in more depth.",
+        ],
       },
       {
         heading: "Second marriage across religions and cultures",
@@ -735,7 +738,7 @@ export const ARTICLES: Article[] = [
           "A matrimonial site: filter by marital status to find others who have been married before, in your city or anywhere in the world.",
         ],
         after: [
-          "A marriage website gives you the widest choice and lets you search at your own pace, which many people find easier the second time around. Our guide to choosing the best marriage platform near you explains what to look for.",
+          "A marriage website gives you the widest choice and lets you search at your own pace, which many people find easier the second time around. Our guide to choosing the best marriage platform near you explains what to look for, and our guide to second marriage online covers profiles and staying safe.",
         ],
       },
       {
@@ -795,7 +798,7 @@ export const ARTICLES: Article[] = [
         a: "Yes. Remarriage after the death of a spouse is widely accepted across faiths and cultures. Take the time you need to grieve, and set your marital status to Widowed on your profile so others understand your story.",
       },
     ],
-    related: ["how-to-find-a-life-partner", "questions-to-ask-before-marriage"],
+    related: ["second-marriage-online", "second-marriage-with-children", "how-to-find-a-life-partner"],
   },
   {
     slug: "getting-married-in-chicago",
@@ -977,6 +980,363 @@ export const ARTICLES: Article[] = [
       },
     ],
     related: ["questions-to-ask-before-marriage", "how-to-find-a-life-partner", "getting-married-in-chicago"],
+  },
+  {
+    slug: "marriage-broker-guide",
+    title: "Marriage Broker: What They Do, What They Charge and How to Choose One",
+    metaTitle: "Marriage Broker: Fees, How They Work | PureLifePartner",
+    description:
+      "What a marriage broker does, how the process works, typical fees, red flags to avoid, and how a marriage broker compares with a matrimonial website, for every religion and country.",
+    category: "Finding a Partner",
+    audience: "all",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readMinutes: 8,
+    summary:
+      "A marriage broker is a person or agency that introduces people who want to marry, usually for a fee. A good broker listens to what you and your family want, checks the people they introduce and stays involved until both sides decide. Before you pay anyone, ask exactly what the fee covers, how they verify members and how many introductions you can expect, and compare that with a verified matrimonial website, which often gives you far more choice for less money.",
+    sections: [
+      {
+        heading: "What is a marriage broker?",
+        paragraphs: [
+          "A marriage broker, also called a matchmaker or marriage agent, helps people who are looking for a spouse meet suitable matches. Instead of searching on your own, you tell the broker about yourself, your family and the partner you hope for, and they suggest people from their own network.",
+          "Marriage brokers exist in almost every culture. In South Asia many families still turn to a trusted rishta matchmaker. Jewish communities have the shadchan, Chinese families have long relied on a matchmaker to bring two families together, and in Japan the nakodo traditionally helped arrange formal introductions. Today the same role is filled by independent matchmakers, marriage bureaus, community volunteers and online services, for people of every religion.",
+        ],
+      },
+      {
+        heading: "How the marriage broker process works",
+        bullets: [
+          "First meeting: the broker meets you, and often your family, to learn about your background, faith, education, work and what you want in a spouse.",
+          "Your profile: they collect your details and photos, and sometimes ask for documents such as ID or proof of marital status.",
+          "Matching: they search their network and suggest people they believe suit you. Some share a short profile first, others arrange a meeting straight away.",
+          "Introductions: if both sides are interested, the broker introduces you, sometimes with families present.",
+          "Follow up: a good broker checks how each meeting went and keeps searching until you find the right person or your agreement ends.",
+        ],
+      },
+      {
+        heading: "How much does a marriage broker charge?",
+        paragraphs: [
+          "Fees vary widely between countries, cities and the kind of service on offer. Some community matchmakers ask for a small gift or nothing at all, while professional and premium matchmaking agencies can charge several thousand in your local currency.",
+        ],
+        bullets: [
+          "Registration fee: a one-off payment to join the broker's list.",
+          "Package fee: a set price for a fixed number of introductions or a fixed period, such as six or twelve months.",
+          "Success fee: an extra payment when an introduction leads to an engagement or marriage.",
+          "Hourly or consultation fees: some personal matchmakers charge for coaching, profile writing or meetings.",
+        ],
+        after: [
+          "Always get the fee, what it includes and the refund rules in writing before you pay. A higher price does not always mean better matches.",
+        ],
+      },
+      {
+        heading: "Red flags: how to avoid a bad marriage broker",
+        bullets: [
+          "They ask for a large payment up front before showing you a single suitable profile.",
+          "They guarantee a marriage within a set time. No honest broker can promise this.",
+          "They will not explain how they check the people they introduce.",
+          "They pressure you or your family to decide quickly, or to pay more to see better matches.",
+          "They ask you to send money to a match, or ask the match to send money to you.",
+          "They have no address, no reviews and no record you can check.",
+        ],
+        after: [
+          "In some countries marriage brokers, especially international ones, must be registered or follow special rules, so check what applies where you live. If something feels wrong, walk away. A genuine broker will understand.",
+        ],
+      },
+      {
+        heading: "Marriage broker vs matrimonial website vs marriage bureau",
+        paragraphs: [
+          "All three can help you find a spouse. The right choice depends on how much choice, control and personal help you want.",
+        ],
+        bullets: [
+          "Marriage broker: personal introductions and family involvement, but a small pool of people and often a high fee.",
+          "Marriage bureau: a more formal agency with a larger list of members, usually local, with fees for registration or packages.",
+          "Matrimonial website: the widest choice, in your city or anywhere in the world, and you search at your own pace. Many are free to join. Look for one that verifies members and keeps your details private.",
+          "Online marriage bureau: a website that combines a large member base with verification and family involvement, so you get some of the care of a broker with the reach of a website.",
+        ],
+        after: [
+          "Our guide to choosing the best marriage platform near you compares these options in more detail, with a checklist you can use before you sign up anywhere.",
+        ],
+      },
+      {
+        heading: "Questions to ask a marriage broker before you sign up",
+        bullets: [
+          "How many active members do you have who match my religion, age and location?",
+          "How do you check identity, marital status and other details?",
+          "How many introductions can I expect, and over what period?",
+          "What exactly does the fee cover, and is any of it refundable?",
+          "How do you protect my photos and personal information?",
+          "Can my family take part, and how?",
+          "Can I speak to people you have helped before?",
+        ],
+      },
+      {
+        heading: "Using a broker and a matrimonial site together",
+        paragraphs: [
+          "You do not have to choose only one route. Many families use a trusted broker for personal introductions while also searching on a matrimonial website for wider choice. This way you are not limited to one person's network, and you can still benefit from the advice of someone who knows your community.",
+          "PureLifePartner is a global matrimonial site for people of every religion and background. Profiles are verified, photos and contact details stay private until you choose to share them, families are welcome to take part, and it is free to join and create your profile.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a marriage broker do?",
+        a: "A marriage broker learns what you and your family want in a spouse, suggests suitable people from their network, arranges introductions and follows up until both sides decide whether to continue.",
+      },
+      {
+        q: "How much does a marriage broker cost?",
+        a: "It varies widely by country and service. Community matchmakers may charge little or nothing, while professional agencies can charge registration fees, package fees and sometimes a success fee when a marriage takes place. Always get the fees in writing first.",
+      },
+      {
+        q: "Is a marriage broker better than a marriage website?",
+        a: "A broker offers personal introductions, while a marriage website offers far more choice and control, usually at a lower cost. Many people use both: a trusted broker for introductions and a verified matrimonial site for a wider search.",
+      },
+      {
+        q: "How can I tell if a marriage broker is genuine?",
+        a: "A genuine broker explains their fees and checks clearly, has a record you can verify, does not guarantee a marriage and never pressures you to pay more or send money to a match.",
+      },
+      {
+        q: "Are marriage brokers used in every religion?",
+        a: "Yes. Matchmakers and marriage brokers are part of Hindu, Muslim, Sikh, Jewish, Christian and many other communities around the world, as well as secular matchmaking agencies.",
+      },
+    ],
+    related: ["best-marriage-platform-near-me", "how-to-find-a-life-partner", "questions-to-ask-before-marriage"],
+  },
+  {
+    slug: "second-marriage-online",
+    title: "Second Marriage Online: How to Find a Partner on a Remarriage Site Safely",
+    metaTitle: "Second Marriage Online: Remarriage Sites Safely | PureLifePartner",
+    description:
+      "How to find a partner for a second marriage online: choosing a remarriage site, writing your profile when divorced or widowed, staying safe from scams and moving from messages to meeting.",
+    category: "Finding a Partner",
+    audience: "all",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readMinutes: 8,
+    summary:
+      "Looking for a second marriage online works best on a matrimonial site that verifies members and lets you filter by marital status, so you meet people who have also been married before. Write an honest profile that states your marital status and any children, keep personal details private until you trust someone, never send money, and involve family or a friend before you meet in person.",
+    sections: [
+      {
+        heading: "Why so many people look for a second marriage online",
+        paragraphs: [
+          "After a divorce or the loss of a spouse, your social circle often changes. Friends are married, family introductions may have dried up, and there is less time to meet new people between work and children. Searching online lets you look at your own pace, from home, in your city or anywhere in the world.",
+          "It also helps you find people in the same situation. On a good remarriage site, many members are divorced, widowed or separated themselves, so there is less need to explain your story and more understanding from the start.",
+        ],
+      },
+      {
+        heading: "How to choose the right second marriage site",
+        bullets: [
+          "Marriage focused: choose a matrimonial site, not a casual dating app, so everyone you meet is serious about marriage.",
+          "Marital status filter: you should be able to search for divorced, widowed or annulled members, and say whether you are open to someone with children.",
+          "Verification: look for a site that checks members' identity so you know who you are talking to.",
+          "Privacy controls: your photos and contact details should stay hidden until you decide to share them.",
+          "Family involvement: if family matters to you, check that relatives can help with the search.",
+          "Clear pricing: you should know what is free and what you pay for before you sign up.",
+        ],
+      },
+      {
+        heading: "Writing your profile when you are divorced or widowed",
+        paragraphs: [
+          "Your profile is your first introduction, so make it honest, warm and forward looking. Set your marital status correctly and mention any children. People who are put off by this are not the right match, and people who are open to it will appreciate your honesty.",
+        ],
+        bullets: [
+          "Keep the past short and positive, for example: \"I was married before and I am ready to build a happy family again.\"",
+          "Focus on who you are now: your values, faith, work, interests and what a typical week looks like.",
+          "Be clear about what you want: whether you are open to more children, to moving, or to someone with children of their own.",
+          "Use recent, clear photos, and keep them private if you prefer until you have spoken to someone.",
+          "Avoid criticising your former spouse. It can worry readers even when your reasons are fair.",
+        ],
+      },
+      {
+        heading: "What to say about your past marriage and your children",
+        paragraphs: [
+          "You do not need to share every detail of your previous marriage in your first conversations. Share more as trust grows. When the time is right, be honest about why the marriage ended, what you learned and any ongoing commitments, such as custody arrangements or financial support.",
+          "If you have children, say so early and explain how they fit into your life. Ask the other person how they feel about children, and listen carefully to the answer. Our guide to a second marriage with children covers introductions and blended families in more depth.",
+        ],
+      },
+      {
+        heading: "Staying safe: fake profiles and money scams",
+        paragraphs: [
+          "Most people on a matrimonial site are genuine, but scammers sometimes target people who are looking for remarriage, especially widows and widowers. Watch for these warning signs:",
+        ],
+        bullets: [
+          "They say they love you very quickly, before you have met or spoken properly.",
+          "They always have a reason not to video call or meet.",
+          "They ask you to move the conversation off the site straight away.",
+          "Their story keeps changing, or their photos look like a model or stock image.",
+          "They ask for money, gift cards, cryptocurrency or help with a bill, travel, visa or emergency.",
+        ],
+        after: [
+          "Never send money to someone you have met online, however genuine they seem. Report suspicious profiles to the site so others are protected too.",
+        ],
+      },
+      {
+        heading: "From messages to meeting, with family involved",
+        bullets: [
+          "Talk on the site first, then move to a phone or video call before you meet.",
+          "Tell a trusted family member or friend who you are meeting, where and when.",
+          "Meet in a public place for the first time, and arrange your own travel.",
+          "Involve families early if that is part of your tradition, and let them meet before any commitment.",
+          "Talk about the big topics before you decide: children, money, where you will live and contact with a former spouse.",
+        ],
+      },
+      {
+        heading: "Finding a second marriage partner on PureLifePartner",
+        paragraphs: [
+          "PureLifePartner is a global matrimonial site for people of every religion, background and country, and many members are looking for a second marriage.",
+        ],
+        bullets: [
+          "Filter by marital status, including divorced, widowed and annulled.",
+          "Verified profiles, so you know who you are talking to.",
+          "Photos and contact details stay private until you choose to share them.",
+          "Search any city or country, close to home or worldwide.",
+          "Families are welcome to take part.",
+          "Free to join and create your profile.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the best way to find a second marriage partner online?",
+        a: "Use a matrimonial site rather than a casual dating app, choose one that verifies members and lets you filter by marital status, and write an honest profile that states your marital status and any children.",
+      },
+      {
+        q: "Is it safe to look for a second marriage online?",
+        a: "It can be, if you use a verified site, keep personal details private until you trust someone, video call before meeting, meet in public and never send money to anyone you have met online.",
+      },
+      {
+        q: "Should I say I am divorced on my online profile?",
+        a: "Yes. Stating your marital status clearly saves time and attracts people who are genuinely open to your situation. You can share the details later, when you feel ready.",
+      },
+      {
+        q: "Are there second marriage sites for widows and widowers?",
+        a: "Yes. Many matrimonial sites, including PureLifePartner, let you set your marital status to widowed and search for others who have been married before.",
+      },
+      {
+        q: "How do I spot a scam on a remarriage site?",
+        a: "Be careful if someone declares strong feelings very quickly, avoids video calls, wants to leave the site straight away or asks for money for any reason. Report the profile and stop contact.",
+      },
+    ],
+    related: ["second-marriage-guide", "second-marriage-with-children", "best-marriage-platform-near-me"],
+  },
+  {
+    slug: "second-marriage-with-children",
+    title: "Second Marriage with Children: How to Build a Happy Blended Family",
+    metaTitle: "Second Marriage with Children: Blended Family Guide | PureLifePartner",
+    description:
+      "A practical guide to a second marriage with children: when to introduce a new partner, talking to children of every age, becoming a stepparent, former spouses, money and faith in a blended family.",
+    category: "Before Marriage",
+    audience: "all",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readMinutes: 9,
+    summary:
+      "A second marriage with children works best when you go slowly. Introduce a new partner only once you are serious, talk to your children honestly in a way that suits their age, let the stepparent build a relationship before taking on discipline, and agree on money, home and contact with former spouses before the wedding. With patience, a blended family can be a very happy one.",
+    sections: [
+      {
+        heading: "When to introduce a new partner to your children",
+        paragraphs: [
+          "Children who have lived through a divorce or the loss of a parent have already faced a big change. Meeting several partners who then disappear can be hard for them, so wait until you are confident the relationship is heading towards marriage.",
+        ],
+        bullets: [
+          "Tell your children about the person before they meet.",
+          "Keep the first meeting short, relaxed and somewhere familiar, such as a park or a meal out.",
+          "Do not expect instant affection. Let the relationship grow over many small meetings.",
+          "Keep your usual time alone with your children, so they do not feel replaced.",
+        ],
+      },
+      {
+        heading: "Talking to children of different ages",
+        bullets: [
+          "Young children: use simple words, reassure them that you love them and that the new person is a friend of the family. Keep routines the same.",
+          "Primary school age: they may ask lots of questions or worry about their other parent. Answer honestly and let them know their feelings are normal.",
+          "Teenagers: they may want more say. Listen to their views, respect their space and do not force closeness.",
+          "Adult children: they may worry about family traditions, inheritance or their late or former parent. Talk openly and give them time.",
+        ],
+        after: [
+          "At every age, the most important message is the same: your love for them is not changing, and they can talk to you about anything.",
+        ],
+      },
+      {
+        heading: "Becoming a stepparent: what to expect",
+        paragraphs: [
+          "Stepparents often hope to be welcomed straight away, but trust takes time. In the early months, focus on being a kind, reliable adult in the child's life rather than a replacement parent.",
+        ],
+        bullets: [
+          "Let the birth parent lead on discipline at first, and agree house rules together.",
+          "Find shared interests, such as a sport, a hobby or cooking together.",
+          "Never speak badly about the child's other parent.",
+          "Expect good days and hard days, and do not take rejection personally.",
+          "Make time as a couple, so your marriage stays strong while the family settles.",
+        ],
+      },
+      {
+        heading: "Dealing with a former spouse and custody",
+        paragraphs: [
+          "If your children's other parent is alive and involved, they will remain part of family life. Children do best when the adults around them stay calm and respectful.",
+        ],
+        bullets: [
+          "Tell your former spouse about your plans to remarry before your children hear it from someone else.",
+          "Keep custody and contact arrangements steady, and avoid changing them suddenly because of the new marriage.",
+          "Agree how decisions about school, health and travel will be made.",
+          "Keep adult disagreements away from the children.",
+        ],
+        after: [
+          "If you were widowed, help your children keep the memory of their parent alive. A new partner who respects that memory will often be welcomed more quickly.",
+        ],
+      },
+      {
+        heading: "Money, homes and inheritance in a blended family",
+        paragraphs: [
+          "Practical questions can cause tension if they are left until after the wedding. Talk about them openly before you marry:",
+        ],
+        bullets: [
+          "Where will you live, and will either of you move house or change schools?",
+          "How will you share household costs and any child support or maintenance?",
+          "Will you keep separate savings for children from each side?",
+          "How will you update your wills and life insurance so every child is protected?",
+          "Do you want more children together, and how might that affect the family?",
+        ],
+        after: [
+          "Laws about property and inheritance differ between countries and faiths, so it is worth speaking to a qualified adviser where you live.",
+        ],
+      },
+      {
+        heading: "Faith and traditions in a blended family",
+        paragraphs: [
+          "When two families come together, they bring their own festivals, customs and beliefs. If you share a faith, agree how you will practise it together. If your backgrounds differ, talk about which traditions you will keep, how children from each side will be raised and how you will include both extended families.",
+          "Blending traditions can become one of the joys of a new family: two sets of celebrations, recipes and stories to share. Speak to a trusted religious leader in your own tradition if you have questions about remarriage or raising stepchildren.",
+        ],
+      },
+      {
+        heading: "Finding a partner who welcomes your children",
+        paragraphs: [
+          "The best start for a blended family is a partner who is genuinely open to children from the beginning. Be clear about your children on your profile and in early conversations, and ask directly how the other person feels.",
+          "On PureLifePartner you can set your marital status, mention your children and search for people who have been married before, in your city or anywhere in the world. Profiles are verified, details stay private until you choose to share them, families are welcome to take part, and it is free to join.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "When should I introduce my new partner to my children?",
+        a: "Wait until you are serious and the relationship is heading towards marriage. Tell your children about the person first, keep the first meeting short and relaxed, and let the relationship grow over time.",
+      },
+      {
+        q: "How do I tell my children I am getting remarried?",
+        a: "Choose a calm moment, be honest in a way that suits their age, reassure them that your love will not change and give them time to ask questions and share their feelings.",
+      },
+      {
+        q: "Should a stepparent discipline stepchildren?",
+        a: "In the early stages it usually works better for the birth parent to handle discipline while the stepparent builds trust. Agree house rules together so the children hear the same message from both adults.",
+      },
+      {
+        q: "How long does it take for a blended family to settle?",
+        a: "Every family is different, but it often takes a few years for a blended family to feel settled. Patience, steady routines and open conversation help a great deal.",
+      },
+      {
+        q: "Can I find a partner who accepts my children on a marriage website?",
+        a: "Yes. Mention your children on your profile and ask about it early. On PureLifePartner you can also search for members who have been married before and may have children of their own.",
+      },
+    ],
+    related: ["second-marriage-guide", "second-marriage-online", "questions-to-ask-before-marriage"],
   },
 ];
 
