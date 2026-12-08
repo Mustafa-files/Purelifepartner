@@ -1338,6 +1338,312 @@ export const ARTICLES: Article[] = [
     ],
     related: ["second-marriage-guide", "second-marriage-online", "questions-to-ask-before-marriage"],
   },
+  {
+    slug: "how-much-is-a-marriage-license",
+    title: "How Much Is a Marriage License? 2026 Costs by State, Waiting Periods and How to Apply",
+    metaTitle: "How Much Is a Marriage License? 2026 Costs | PureLifePartner",
+    description:
+      "How much a marriage license costs in 2026, with typical fees in New York, California, Texas, Florida, Illinois, Nevada and more, plus waiting periods, premarital course discounts and what to bring.",
+    category: "Before Marriage",
+    audience: "all",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 7,
+    summary:
+      "A marriage license in the United States usually costs between $30 and $120, depending on the state and county. New York City charges $35, Cook County in Illinois $60, and Clark County in Nevada (Las Vegas) about $102, while several states, including Texas, Florida and Georgia, cut the fee if you complete a premarital course. Always check your county clerk's website for the current fee before you apply.",
+    sections: [
+      {
+        heading: "How much is a marriage license in 2026?",
+        paragraphs: [
+          "There is no single national price. Each state sets its own rules and, in many states, each county sets its own fee. Most couples pay somewhere between $30 and $120 for the license itself, with extra costs for certified copies of the marriage certificate and for a civil ceremony if you have one at a courthouse or city hall.",
+          "The figures below are typical fees for 2026. Fees change from time to time and can differ between counties in the same state, so treat them as a guide and confirm the exact amount with the clerk's office where you will apply.",
+        ],
+      },
+      {
+        heading: "Marriage license cost by state: typical 2026 fees",
+        bullets: [
+          "New York City: $35 from the NYC City Clerk, with a 24 hour wait before the ceremony. Our guide to getting married in New York City covers the Project Cupid appointment step by step.",
+          "Illinois (Cook County and Chicago): $60, with a one day wait. The license is valid for 60 days.",
+          "California: usually about $80 to $110, depending on the county. California offers both public and confidential licenses, and there is no waiting period.",
+          "Texas: about $70 to $85, depending on the county, with a 72 hour waiting period. Completing an approved premarital course can save around $60 and waive the wait.",
+          "Florida: about $93.50, reduced by $32.50 if you complete a four hour premarital course. Florida residents who skip the course must wait three days.",
+          "Nevada (Clark County and Las Vegas): about $102, with no waiting period and no blood test, which is why Las Vegas weddings are so popular.",
+          "New Jersey: $28, with a 72 hour waiting period.",
+          "Georgia: usually about $56 to $76, with a lower fee for couples who complete premarital education.",
+          "Pennsylvania: usually about $40 to $100, depending on the county, with a three day waiting period.",
+        ],
+        after: [
+          "Many county offices also charge a small card processing fee, and some only accept certain payment methods, so check before your appointment.",
+        ],
+      },
+      {
+        heading: "Other costs to budget for",
+        bullets: [
+          "Certified copies of your marriage certificate: often $10 to $25 each. You will need these to change your name, update a passport or apply for a visa.",
+          "A civil ceremony at a courthouse or city hall: often $25 to $100 on top of the license.",
+          "An officiant's fee if you marry outside a courthouse: this varies widely.",
+          "Name change documents: new passport, driving license and bank records each have their own fees.",
+        ],
+      },
+      {
+        heading: "Waiting periods and how long a license is valid",
+        paragraphs: [
+          "Some states let you marry the same day you get your license, while others make you wait between one and five days. Every license also expires, usually after 30 to 90 days, so time your application around your wedding date. If your license expires before the ceremony, you will need to apply and pay again.",
+        ],
+      },
+      {
+        heading: "What you need to apply for a marriage license",
+        bullets: [
+          "Valid photo ID for both partners, such as a passport or driving license.",
+          "Proof of age, if your ID does not show it, such as a birth certificate.",
+          "Details of any previous marriage, and sometimes a divorce decree or death certificate showing when it ended.",
+          "Social Security numbers in many states, if you have them.",
+          "Both partners present, in person or by video where the county allows it.",
+          "The fee, paid by an accepted method.",
+        ],
+      },
+      {
+        heading: "Religious weddings and the marriage license",
+        paragraphs: [
+          "Whatever your faith, a religious ceremony alone is usually not enough to be legally married in the United States. You still need a state marriage license, and the person leading your ceremony, whether a priest, pastor, imam, rabbi, pandit or granthi, signs and returns it so your marriage is registered. Many couples have their religious ceremony and legal registration on the same day for this reason.",
+        ],
+      },
+      {
+        heading: "Before the license: finding the right partner",
+        paragraphs: [
+          "PureLifePartner is a matrimonial site for people of every religion, background and country. Create a free profile, set your faith, values and the kind of partner you are looking for, and search across the United States or worldwide. Profiles are verified, and your photos and contact details stay private until you decide to share them.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much is a marriage license?",
+        a: "Most US marriage licenses cost between $30 and $120, depending on the state and county. For example, New York City charges $35, Cook County in Illinois $60 and Clark County in Nevada about $102.",
+      },
+      {
+        q: "Where is the cheapest marriage license?",
+        a: "Some of the lowest fees are in states such as New Jersey, where a license costs $28, and in counties that offer a discount for completing a premarital course, as in Texas, Florida and Georgia.",
+      },
+      {
+        q: "Can I get a marriage license and get married the same day?",
+        a: "In some places, yes. Nevada and California have no waiting period. New York has a 24 hour wait, and Texas and New Jersey require 72 hours unless a waiver applies.",
+      },
+      {
+        q: "How long is a marriage license valid?",
+        a: "Usually between 30 and 90 days, depending on the state. New York and Illinois licenses are valid for 60 days. If it expires before your ceremony, you must apply again.",
+      },
+      {
+        q: "Does a religious wedding need a marriage license?",
+        a: "Yes, in the United States you need a state marriage license for your marriage to be legally recognized, even if you also have a religious ceremony. Your officiant signs the license after the ceremony.",
+      },
+    ],
+    related: ["getting-married-in-new-york-city", "getting-married-in-chicago", "questions-to-ask-before-marriage"],
+  },
+  {
+    slug: "muslim-marriage-usa",
+    title: "Muslim Marriage in the USA: How to Find a Muslim Spouse and Make Your Marriage Legal",
+    metaTitle: "Muslim Marriage in the USA: Find a Spouse | PureLifePartner",
+    description:
+      "A guide for Muslims looking for marriage in the USA: where to meet a Muslim spouse, Muslim matrimonial sites, options for divorced and widowed Muslims, and how to register your marriage legally.",
+    category: "Islamic Guidance",
+    audience: "muslim",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 8,
+    summary:
+      "Muslims looking for marriage in the USA usually meet through family introductions, their mosque and community events, and Muslim matrimonial sites that let them search by city, sect and marital status. Divorced and widowed Muslims can filter for others who have been married before. To be legally married in the US you also need a state marriage license, signed by your imam after the ceremony.",
+    sections: [
+      {
+        heading: "Looking for a Muslim for marriage in the USA",
+        paragraphs: [
+          "The United States is home to millions of Muslims from every background: South Asian, Arab, African American, African, Turkish, Bosnian, Southeast Asian and converts from many walks of life. That diversity is a blessing, but it can also make it harder to meet someone who shares your values, culture and goals, especially if you live away from a large community.",
+          "Many young Muslims in America also find that the traditional route, where family members know of a suitable match, does not reach far enough. That is why more Muslims now combine family introductions with a halal, marriage focused website.",
+        ],
+      },
+      {
+        heading: "Where Muslims in America meet a spouse",
+        bullets: [
+          "Family and friends: still one of the most trusted ways, especially when parents and relatives know the other family.",
+          "Your local mosque: many mosques keep a marriage list, run matrimonial events or have an imam who helps with introductions.",
+          "Muslim conventions and community events: large national gatherings and local fundraisers bring together Muslims from many cities.",
+          "Muslim matrimonial sites: you can search beyond your own city by age, location, ethnicity, sect, prayer and marital status, and involve your wali or family from the start.",
+        ],
+      },
+      {
+        heading: "Choosing a Muslim matrimonial site in the USA",
+        bullets: [
+          "Marriage, not casual dating: everyone on the site should be looking for marriage.",
+          "Verified profiles: identity checks reduce fake accounts and scams.",
+          "Privacy: photos and contact details should stay hidden until you choose to share them.",
+          "Family involvement: your wali or parents should be able to take part.",
+          "Useful filters: city and state, sect, practice, ethnicity, language and marital status.",
+        ],
+        after: [
+          "Our guide on whether online Muslim matchmaking is halal explains how to search online in a way that stays within Islamic guidelines.",
+        ],
+      },
+      {
+        heading: "Divorced and widowed Muslims: finding a match near you",
+        paragraphs: [
+          "Divorce and remarriage are a normal part of Muslim life, and many of the Companions married more than once. Even so, divorced Muslims in the USA often say that dating apps feel wrong for them and that community introductions slow down after a first marriage ends.",
+          "Instead of searching for divorced Muslim dating sites near you, look for a Muslim matrimonial site that lets you filter by marital status and location. That way you can find divorced or widowed Muslims in your own city or state who understand your situation and are serious about marriage.",
+        ],
+        bullets: [
+          "Set your marital status honestly and mention any children.",
+          "Search for members who are divorced, widowed or annulled, and say whether you are open to a partner with children.",
+          "Keep the story of your previous marriage short and positive on your profile.",
+          "Involve a wali or trusted family member early, just as you would in a first marriage.",
+        ],
+      },
+      {
+        heading: "Making your Muslim marriage legal in the USA",
+        paragraphs: [
+          "An Islamic marriage contract on its own is usually not recognized by US law. To be legally married, you need a marriage license from the state or county where the wedding takes place. After the religious ceremony, the imam or another authorized officiant signs the license and returns it to the clerk, and your marriage is registered.",
+          "Registering protects both spouses, especially the wife, with rights to property, inheritance, immigration status and support. Fees and waiting periods vary by state; see our guide on how much a marriage license costs for typical 2026 figures.",
+        ],
+      },
+      {
+        heading: "Muslim marriage in major US cities",
+        paragraphs: [
+          "PureLifePartner has local pages for Muslims looking for marriage in New York, Chicago, Houston, Dallas and Los Angeles, with details of the community in each city. You can also search for Muslim members anywhere in the United States, or in Canada, the UK and the Gulf if you are open to moving.",
+        ],
+      },
+      {
+        heading: "Find a Muslim spouse on PureLifePartner",
+        bullets: [
+          "Verified Muslim profiles across the United States and worldwide.",
+          "Filters for city, sect, ethnicity, prayer and marital status, including divorced and widowed.",
+          "Photos and contact details private until you choose to share them.",
+          "Your wali and family are welcome to take part.",
+          "Free to join and create your profile.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How can I find a Muslim for marriage in the USA?",
+        a: "Combine family introductions and your local mosque with a Muslim matrimonial site that verifies members and lets you search by city, sect and marital status, so you can meet serious Muslims across the country.",
+      },
+      {
+        q: "Are there sites for divorced Muslims looking for marriage near me?",
+        a: "Yes. Muslim matrimonial sites such as PureLifePartner let you filter by marital status and location, so you can find divorced and widowed Muslims in your area who are looking for marriage, not casual dating.",
+      },
+      {
+        q: "Is an Islamic marriage legal in the USA?",
+        a: "The religious ceremony alone is usually not legally binding. You also need a state marriage license, which the imam or another authorized officiant signs after the ceremony so the marriage is registered.",
+      },
+      {
+        q: "Can an imam legally marry a couple in the USA?",
+        a: "In most states, yes. Religious leaders, including imams, can usually solemnize a marriage and sign the license. Some states or counties ask officiants to register first, so check local rules.",
+      },
+      {
+        q: "Can my wali be involved if I search online?",
+        a: "Yes. A good Muslim matrimonial site welcomes your wali and family, and you can include them in conversations and meetings from the start.",
+      },
+    ],
+    scholarNote: true,
+    related: ["is-online-muslim-matchmaking-halal", "wali-role-in-online-muslim-marriage", "second-marriage-guide"],
+  },
+  {
+    slug: "muslim-marriage-canada",
+    title: "Muslim Marriage in Canada: Finding a Spouse in Toronto, Montreal and Beyond",
+    metaTitle: "Muslim Marriage in Canada: Toronto & Montreal | PureLifePartner",
+    description:
+      "A guide to Muslim marriage in Canada: finding a Muslim spouse in Toronto, Mississauga, Montreal and across Canada, making your marriage legal in Ontario and Quebec, and mariage musulman à Montréal.",
+    category: "Islamic Guidance",
+    audience: "muslim",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 8,
+    summary:
+      "Muslims in Canada find a spouse through family, their mosque and Muslim matrimonial sites that let them search by city, from Toronto and Mississauga to Montreal, Calgary and Vancouver. For the marriage to be legal, it must be registered with the province: in Ontario you need a marriage licence, and in Quebec the marriage must be published at least 20 days before a ceremony led by an authorized officiant.",
+    sections: [
+      {
+        heading: "Muslim marriage in Canada today",
+        paragraphs: [
+          "Canada has one of the fastest growing Muslim communities in the West, with large populations in the Greater Toronto Area, Montreal, Ottawa, Calgary, Edmonton and Vancouver. Families come from Pakistan, India, Bangladesh, the Arab world, North and East Africa, Iran, Afghanistan, Bosnia and beyond, and many young Canadian Muslims grew up between two or more cultures.",
+          "That mix means there are many potential partners, but they are spread across a huge country. Most Muslims looking for marriage in Canada now use a combination of family introductions, community networks and Muslim matrimonial sites.",
+        ],
+      },
+      {
+        heading: "Where Canadian Muslims meet a spouse",
+        bullets: [
+          "Family and community introductions, still the most trusted route for many families.",
+          "Mosques and Islamic centres, many of which help with introductions or host marriage events.",
+          "Muslim student associations at universities, for those in or after higher education.",
+          "Muslim matrimonial sites, which let you search by city, province, ethnicity, sect and marital status, with your wali or family involved.",
+        ],
+      },
+      {
+        heading: "Muslim marriage in Toronto and Mississauga",
+        paragraphs: [
+          "The Greater Toronto Area is home to the largest Muslim community in Canada, with many mosques and community centres across Toronto, Mississauga, Brampton, Markham and Scarborough. Many families here look for a partner from a similar background, while many young professionals are open to marrying across cultures. A matrimonial site makes it easy to do both.",
+        ],
+      },
+      {
+        heading: "Mariage musulman à Montréal",
+        paragraphs: [
+          "Montreal has a large and diverse Muslim community, including many families from Morocco, Algeria, Tunisia, Lebanon, Syria and West Africa, so French is often the shared language. Si vous cherchez un mariage musulman à Montréal ou ailleurs au Québec, PureLifePartner vous permet de trouver des musulmans sérieux par ville, origine et statut marital, avec la participation de votre famille ou de votre wali.",
+          "Au Québec, un mariage religieux doit aussi être célébré par un célébrant autorisé et publié au moins 20 jours à l'avance pour être reconnu légalement. Many imams in Montreal are authorized to celebrate marriages, so the religious and legal steps can happen together.",
+        ],
+      },
+      {
+        heading: "Making your marriage legal in Canada",
+        paragraphs: [
+          "Marriage is registered by each province, so the rules depend on where your wedding takes place. A religious ceremony on its own is not legally recognized unless the officiant is authorized by the province and the marriage is registered.",
+        ],
+        bullets: [
+          "Ontario: apply for a marriage licence at a municipal office. Fees are set by each municipality and are often around $130 to $180. The licence is valid for three months, and an imam registered with the province can perform the ceremony.",
+          "Quebec: no licence is needed, but the marriage must be published at least 20 days before the ceremony, and it must be celebrated by an authorized officiant, such as a registered imam, a court clerk or a notary.",
+          "British Columbia and Alberta: apply for a marriage licence through an authorized issuer, then marry with a registered religious or civil officiant.",
+          "In every province: bring valid ID and proof that any previous marriage has ended, such as a divorce certificate.",
+        ],
+        after: [
+          "Fees and documents change, so check with your province or municipality before you apply. Registering your marriage protects both spouses' rights to property, support and immigration sponsorship.",
+        ],
+      },
+      {
+        heading: "Divorced and widowed Muslims in Canada",
+        paragraphs: [
+          "If you are looking for a second marriage, choose a site that lets you filter by marital status, so you meet other divorced or widowed Muslims who understand your situation. Be honest about any children and involve your family early. Our second marriage guide has more practical advice.",
+        ],
+      },
+      {
+        heading: "Find a Muslim spouse in Canada on PureLifePartner",
+        bullets: [
+          "Verified Muslim profiles in Toronto, Mississauga, Montreal and across Canada.",
+          "Search by city, ethnicity, sect, language and marital status.",
+          "Photos and contact details stay private until you choose to share them.",
+          "Your wali and family are welcome to take part.",
+          "Free to join and create your profile.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do Muslims find a spouse in Canada?",
+        a: "Through family and community introductions, mosques and Islamic centres, and Muslim matrimonial sites that let them search by city, ethnicity, sect and marital status across Canada.",
+      },
+      {
+        q: "Is an Islamic marriage legal in Canada?",
+        a: "It is legal when the officiant is authorized by the province and the marriage is registered. In Ontario you also need a marriage licence, and in Quebec the marriage must be published at least 20 days before the ceremony.",
+      },
+      {
+        q: "How much is a marriage licence in Ontario?",
+        a: "Fees are set by each municipality and are often around $130 to $180. The licence is valid for three months from the date it is issued.",
+      },
+      {
+        q: "Where can I find Muslim marriage in Montreal?",
+        a: "Montreal has many mosques and community centres, and Muslim matrimonial sites such as PureLifePartner let you search for Muslim members in Montreal and across Quebec, in English or French.",
+      },
+      {
+        q: "Can I search for a Muslim spouse outside Canada?",
+        a: "Yes. On PureLifePartner you can search in Canada, the United States, the UK, the Gulf and worldwide, if you are open to a partner from another country.",
+      },
+    ],
+    scholarNote: true,
+    related: ["muslim-marriage-usa", "is-online-muslim-matchmaking-halal", "second-marriage-guide"],
+  },
 ];
 
 export function getArticle(slug: string) {
