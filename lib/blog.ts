@@ -900,16 +900,36 @@ export const ARTICLES: Article[] = [
     audience: "all",
     city: "new-york",
     published: "2026-11-28",
-    updated: "2026-11-28",
-    readMinutes: 7,
+    updated: "2026-12-11",
+    readMinutes: 10,
     summary:
-      "To get married in New York City you need a New York State marriage license from the NYC City Clerk. It costs $35, both partners must attend an appointment together (in person or by video through Project Cupid), and you must wait at least 24 hours before the ceremony. The license is valid for 60 days and can be used anywhere in New York State.",
+      "To get married in New York City you need a New York State marriage license from the NYC City Clerk. It costs $35, both partners must attend an appointment together (in person or by video through Project Cupid), and you must wait at least 24 hours before the ceremony. The license is valid for 60 days and can be used anywhere in New York State. You do not need to live in New York or be a US citizen, and no blood test is required.",
     sections: [
       {
         heading: "NYC marriage news in 2026",
         paragraphs: [
           "The NYC Marriage Bureau at 141 Worth Street in Manhattan is one of the busiest wedding venues in America, and in 2026 it still runs by appointment only. There are no walk-ins at any of the five borough offices, so couples book both their marriage license and their City Hall ceremony online through Project Cupid. Popular slots, especially Fridays and dates with special meaning, can go within minutes of being released.",
-          "There is some good news for families: couples with a scheduled City Hall ceremony can now bring up to four guests, and the option of a virtual marriage license appointment remains in place. This summer the Manhattan bureau's well known golden doors, a favorite backdrop for wedding photos, were boarded up during building work, and the city has shared plans for a new entrance. Below is everything you need to know about getting married in New York City, from the license to finding the right partner in the first place.",
+          "There is some good news for families: couples with a scheduled City Hall ceremony can now bring up to four guests, and the option of a virtual marriage license appointment remains in place. Virtual ceremonies, however, are no longer offered, so the ceremony itself has to happen in person. This summer the Manhattan bureau's well known golden doors, a favorite backdrop for wedding photos, were boarded up during building work, and the city has shared plans for a new entrance.",
+          "The bureau also made headlines in February 2026, when Mayor Zohran Mamdani officiated about half a dozen weddings at the Manhattan Marriage Bureau to mark Valentine's Day. It was the first time a sitting mayor had married couples there, and the couples were ordinary New Yorkers who already had appointments that morning, not people picked for the cameras. City Clerk Michael McSweeney, who has run the office since 2009, has often said that couples from almost every country in the world marry there.",
+          "One more story to watch is the price. Two companion bills in Albany, S10191 in the State Senate (sponsored by Senator John Liu) and A11049 in the Assembly, would raise the New York City marriage license fee from $35 to $60 and let the city charge up to $55 for a City Clerk ceremony, up from $25. According to the sponsor's memo, the ceremony fee has not gone up since 1990. As of December 2026 both bills are still sitting in the judiciary committees and have not passed, so today's prices still apply. If they do pass, the new fees would take effect straight away, so couples planning a 2027 wedding should check the fee when they book.",
+          "Below is everything you need to know about getting married in New York City, from the license requirements to finding the right partner in the first place.",
+        ],
+      },
+      {
+        heading: "NYC marriage license requirements: the full checklist",
+        paragraphs: [
+          "Before you book anything on Project Cupid, make sure you and your partner meet every one of New York's requirements. Most problems at the appointment come from expired ID or a divorce that is not quite final.",
+        ],
+        bullets: [
+          "Age: both partners must be at least 18. New York raised its minimum marriage age to 18 in 2021, and there are no exceptions for parental or court consent.",
+          "Not already married: any earlier marriage must be fully ended by divorce, annulment or the death of a spouse. You will be asked for the date and place each earlier marriage ended, so have the details of your divorce decree to hand.",
+          "Not closely related: you cannot marry a parent, grandparent, child, sibling, half sibling, aunt, uncle, niece or nephew. First cousins can marry in New York.",
+          "Valid photo ID for each partner: a driver's license, learner's permit, non-driver ID, IDNYC card, passport from any country, US military ID, Certificate of Naturalization or Permanent Resident card. It must be current, not expired.",
+          "Both partners present: you must attend the same appointment together, in person at a borough office or by video through Project Cupid.",
+          "No residency or citizenship rules: you do not need to live in New York City or New York State, and you do not need to be a US citizen or resident. Tourists and international students marry in NYC every day.",
+          "No blood test or medical exam: New York dropped premarital blood tests long ago.",
+          "Gender: same-sex couples have been able to marry in New York since 2011, under exactly the same rules.",
+          "Your new surname, if you want one: the license application asks if either of you wants to change your surname after marriage. Your marriage certificate then becomes the document you use to update your Social Security card, passport and bank records.",
         ],
       },
       {
@@ -942,6 +962,25 @@ export const ARTICLES: Article[] = [
         paragraphs: [
           "A City Hall wedding is the classic New York choice. A City Clerk officiant can marry you at any borough office for $25, and you leave with your marriage certificate the same day. You must book the ceremony in advance on Project Cupid, bring at least one witness aged 18 or over with photo ID, and keep your group to no more than six people in total, including the two of you and your witness. Many couples marry at City Hall first and hold a religious or cultural celebration with family later.",
           "If faith is at the heart of your wedding, New York has a place of worship for almost every tradition. The city is home to St. Patrick's Cathedral, Temple Emanu-El, the Islamic Cultural Center of New York, the Hindu Temple Society of North America in Flushing, the Sikh Cultural Society in Richmond Hill, and Greek and Russian Orthodox cathedrals. Whatever you choose, make sure your officiant is legally able to perform marriages in New York and that your ceremony falls within your license's 60 day window.",
+          "If a friend or relative wants to lead your ceremony but is not ordained or a judge, the City Clerk offers a One-Day Marriage Officiant License. It lets that person legally marry you on one specific day in New York City.",
+        ],
+      },
+      {
+        heading: "Marrying in NYC as a visitor, or using your marriage abroad",
+        paragraphs: [
+          "New York City is one of the easiest places in the world for couples from other countries to marry, because there is no residency rule and a passport from any country counts as ID. Many couples fly in, get their license, marry at City Hall a day or two later and celebrate back home with family.",
+          "If you will need your marriage recognized in another country, for a spouse visa or to register it at your embassy, ask the City Clerk for an Extended Marriage Certificate and a Letter of Exemplification. Many countries also want an apostille from the New York Department of State. Check what your home country's embassy or consulate needs before you travel, as it can take several weeks to collect everything.",
+        ],
+      },
+      {
+        heading: "A simple NYC wedding timeline",
+        bullets: [
+          "Two to three months before: talk through faith, family, money and where you will live, choose a date, and decide between City Hall, a place of worship or another venue.",
+          "Six to eight weeks before: watch Project Cupid for new license and ceremony slots and book as soon as they open. Popular dates go fast.",
+          "Two to four weeks before: fill in the online marriage license application and check that both IDs are valid and not about to expire.",
+          "At least one day before the ceremony: attend your license appointment together and pay the $35 fee.",
+          "Wedding day: bring your license, your IDs and a witness aged 18 or over. Your officiant signs the license and returns it to the City Clerk within 5 business days.",
+          "About three weeks after: your Certificate of Marriage Registration arrives by mail. Order extra certified copies if you plan to change your name or apply for a visa.",
         ],
       },
       {
@@ -977,6 +1016,18 @@ export const ARTICLES: Article[] = [
       {
         q: "How long is a New York marriage license valid?",
         a: "It is valid for 60 days from the date it is issued, or 180 days for active military personnel. It can be used for a ceremony anywhere in New York State.",
+      },
+      {
+        q: "What are the requirements for a marriage license in NYC?",
+        a: "Both partners must be at least 18, not already married, and not closely related. You both need valid, unexpired photo ID, you must attend the same appointment together in person or by video, and you pay a $35 fee. There is no residency, citizenship or blood test requirement.",
+      },
+      {
+        q: "Can non-residents or tourists get married in NYC?",
+        a: "Yes. New York has no residency or citizenship requirement, and a valid passport from any country is accepted as ID. If you need your marriage recognized abroad, ask the City Clerk for an Extended Marriage Certificate and a Letter of Exemplification.",
+      },
+      {
+        q: "Is the NYC marriage license fee going up?",
+        a: "Not yet. Bills S10191 and A11049 in the New York State Legislature would raise the NYC license fee from $35 to $60 and allow a City Clerk ceremony fee of up to $55. As of December 2026 both bills are still in committee, so the current fees of $35 for the license and $25 for the ceremony still apply.",
       },
     ],
     related: ["questions-to-ask-before-marriage", "how-to-find-a-life-partner", "getting-married-in-chicago"],
@@ -1347,7 +1398,7 @@ export const ARTICLES: Article[] = [
     category: "Before Marriage",
     audience: "all",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-11",
     readMinutes: 7,
     summary:
       "A marriage license in the United States usually costs between $30 and $120, depending on the state and county. New York City charges $35, Cook County in Illinois $60, and Clark County in Nevada (Las Vegas) about $102, while several states, including Texas, Florida and Georgia, cut the fee if you complete a premarital course. Always check your county clerk's website for the current fee before you apply.",
@@ -1362,7 +1413,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Marriage license cost by state: typical 2026 fees",
         bullets: [
-          "New York City: $35 from the NYC City Clerk, with a 24 hour wait before the ceremony. Our guide to getting married in New York City covers the Project Cupid appointment step by step.",
+          "New York City: $35 from the NYC City Clerk, with a 24 hour wait before the ceremony, plus $25 for a City Hall ceremony. Bills now in the State Legislature (S10191 and A11049) would raise these to $60 for the license and up to $55 for the ceremony, though as of December 2026 they have not passed. Our guide to getting married in New York City covers the full license requirements and the Project Cupid appointment step by step.",
           "Illinois (Cook County and Chicago): $60, with a one day wait. The license is valid for 60 days.",
           "California: usually about $80 to $110, depending on the county. California offers both public and confidential licenses, and there is no waiting period.",
           "Texas: about $70 to $85, depending on the county, with a 72 hour waiting period. Completing an approved premarital course can save around $60 and waive the wait.",
